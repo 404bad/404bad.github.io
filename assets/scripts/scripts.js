@@ -284,7 +284,7 @@ function initializeContactForm() {
     const btnLabel = btn ? btn.textContent : "";
     if (btn) {
       btn.disabled = true;
-      btn.textContent = "Sending…";
+      btn.textContent = "Spinning the web…";
     }
     try {
       const isAppsScript = ep.includes("script.google.com");
@@ -312,11 +312,13 @@ function initializeContactForm() {
         if (!r.ok) throw new Error(r.status);
       }
       form.reset();
-      say("Thank you — your message has been sent.");
+      say(
+        "Thwip! Your message has been sent. My spidey-sense is already tingling.",
+      );
     } catch (err) {
       console.error("Contact form error:", err);
       say(
-        "Something went wrong sending your message. Please email me directly.",
+        "Looks like a villain cut the web line—your message didn't go through. Please email me directly so we can still connect.",
         true,
       );
     } finally {
