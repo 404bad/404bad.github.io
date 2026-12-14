@@ -1,0 +1,123 @@
+/* ═══════════════════════════════════════════════════════════
+     8. CONTACT FORM — validation
+     ═══════════════════════════════════════════════════════════ */
+  const $form = $("#contactForm");
+  const $nameInput = $("#contactName");
+  const $emailInput = $("#contactEmail");
+  const $msgInput = $("#contactMsg");
+  const $nameErr = $("#nameError");
+  const $emailErr = $("#emailError");
+  const $msgErr = $("#msgError");
+  const $success = $("#formSuccess");
+
+  function setError($input, $err, msg) {
+    $input.addClass("input-error");
+    $err.text(msg);
+  }
+
+  function clearError($input, $err) {
+    $input.removeClass("input-error");
+    $err.text("");
+  }
+
+  function isValidEmail(val) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+  }
+
+  // Live validation
+  $nameInput.on("input", function () {
+    $(this).val().trim().length >= 2
+      ? clearError($nameInput, $nameErr)
+      : setError($nameInput, $nameErr, "⚠ Name must be at least 2 characters.");
+  });
+
+  $emailInput.on("input", function () {
+    isValidEmail($(this).val().trim())
+      ? clearError($emailInput, $emailErr)
+      : setError(
+          $emailInput,
+          $emailErr,
+          "⚠ Please enter a valid email address.",
+        );
+  });
+
+  $msgInput.on("input", function () {
+    $(this).val().trim().length >= 10
+      ? clearError($msgInput, $msgErr)
+      : setError(
+          $msgInput,
+          $msgErr,
+          "⚠ Message must be at least 10 characters.",
+        );
+  });
+
+  $form.on("submit", function (e) {
+    e.preventDefault();
+    $success.text("");
+    let valid = true;
+
+    const name = $nameInput.val().trim();
+    const email = $emailInput.val().trim();
+    const msg = $msgInput.val().trim();
+
+    if (name.length < 2) {
+      setError($nameInput, $nameErr, "⚠ Name must be at least 2 characters.");
+      valid = false;
+    } else {
+      clearError($nameInput, $nameErr);
+    }
+
+    if (!isValidEmail(email)) {
+      setError($emailInput, $emailErr, "⚠ Please enter a valid email address.");
+      valid = false;
+    } else {
+      clearError($emailInput, $emailErr);
+    }
+
+    if (msg.length < 10) {
+      setError($msgInput, $msgErr, "⚠ Message must be at least 10 characters.");
+      valid = false;
+    } else {
+      clearError($msgInput, $msgErr);
+    }
+
+    if (!valid) return;
+
+    const $btn = $form.find('button[type="submit"]');
+    $btn
+      .prop("disabled", true)
+      .html('<i class="fa-solid fa-spinner fa-spin"></i> Sending…');
+
+    // ── Replace this with your deployed Apps Script Web App URL ──
+    const SHEET_URL =
+      "https://script.google.com/macros/s/AKfycbzcfsXeUOL0h_t06vnff-nPbuyHBvbVPjVnr8H6lERUXWhILKLmPUzB5hLNgysqpTz_/exec";
+
+    const payload = {
+      timestamp: new Date().toISOString(),
+      name: name,
+      email: email,
+      message: msg,
+    };
+
+    fetch(SHEET_URL, {
+      method: "POST",
+      mode: "no-cors", // Apps Script requires no-cors
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    })
+      .then(() => {
+        $success.html("✓ Message received! I'll get back to you within 24h.");
+        $form[0].reset();
+        $btn
+          .prop("disabled", false)
+          .html('<i class="fa-solid fa-paper-plane"></i> ./send_message.sh');
+      })
+      .catch(() => {
+        $success.html(
+          '<span style="color:var(--clr-pink)">⚠ Something went wrong. Please email me directly.</span>',
+        );
+        $btn
+          .prop("disabled", false)
+          .html('<i class="fa-solid fa-paper-plane"></i> ./send_message.sh');
+      });
+  });

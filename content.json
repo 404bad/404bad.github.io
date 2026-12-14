@@ -1,0 +1,327 @@
+{
+  "site": {
+    "name": "Kailash Badu",
+    "title": "Backend Developer & DevOps Enthusiast",
+    "logo": "Kailash Badu",
+    "location": "Lalitpur, Nepal",
+    "email": "badukailash001@gmail.com",
+    "copyright": "Kailash Badu"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "#home"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Arsenal",
+      "href": "#arsenal"
+    },
+    {
+      "label": "Projects",
+      "href": "#projects"
+    },
+    {
+      "label": "Journal",
+      "href": "#journal"
+    },
+    {
+      "label": "Certifications",
+      "href": "#certifications"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "YOUR FRIENDLY NEIGHBORHOOD DEVOPS LEARNER",
+    "heading": "With Great Uptime\nComes Great Responsibility.",
+    "description": "I'm Kailash Badu. I wasn't bitten by a radioactive spider—just hooked by my first broken deployment at 2 a.m. Now I'm learning to spot red pipelines early and automate workflows so downtime never gets the final word.",
+    "primaryButton": "Swing to My Projects",
+    "primaryUrl": "#projects",
+    "secondaryButton": "Grab My CV",
+    "secondaryUrl": "/assets/cv/Kailash_Badu.pdf",
+    "model": "assets/models/samurai/spiderman.glb",
+    "modelHeight": 3.6,
+    "modelRotationY": 0,
+    "modelCredit": "Spider-Man and Miles Morales are Marvel/Sony characters. This is an unofficial fan tribute and is not affiliated with or endorsed by them."
+  },
+  "about": {
+    "heading": "Learning the Craft. Building for the Cloud.",
+    "name": "Kailash Badu",
+    "role": "Backend Developer & DevOps Enthusiast",
+    "image": "assets/images/profile/kailash-badu-ai.png",
+    "imageAlt": "Portrait of Kailash Badu",
+    "intro": "An aspiring Backend Developer and DevOps enthusiast based in Lalitpur, Nepal.",
+    "description": "With a solid foundation in HTML, CSS, and JavaScript, I focus on building reliable web solutions while learning real-world development workflows and team collaboration. Currently pursuing a Bachelor's in Computer & Information Sciences at Tribhuvan University alongside an intensive DevOps training program, I am actively developing hands-on skills in cloud infrastructure, CI/CD pipelines, and automation. I am eager to keep learning and grow into a dedicated DevOps and Cloud Engineering role.",
+    "philosophy": "Great engineers aren't made overnight—they are built through curiosity, discipline, and the courage to keep improving every day.",
+    "location": "Lalitpur, Nepal",
+    "currentFocus": "Cloud infrastructure, CI/CD pipelines and automation",
+    "interests": [
+      "Cloud Engineering",
+      "DevOps",
+      "Automation",
+      "Distributed systems",
+      "Open source"
+    ],
+    "statistics": [
+      {
+         "value": "4+",
+         "label": "Hands-On Projects"
+      },
+      {
+        "value": "4",
+        "label": "Certifications"
+      },
+      {
+        "value": "10+",
+        "label": "Tools Explored"
+      }
+    ],
+    "timeline": [
+      {
+        "year": "Foundation",
+        "title": "Web Development",
+        "text": "Built my core understanding of the web with HTML, CSS, and JavaScript."
+      },
+      {
+        "year": "Professional",
+        "title": "Codavatar Tech Pvt. Ltd.",
+        "text": "Gaining hands-on experience and growing in a professional development environment."
+      },
+      {
+        "year": "Studying",
+        "title": "Tribhuvan University",
+        "text": "Bachelor's in Computer Science and Information Technology."
+      },
+      {
+        "year": "Now",
+        "title": "DevOps Training",
+        "text": "Intensive training in cloud infrastructure, CI/CD and automation."
+      }
+    ],
+    "model": "assets/models/samurai/miles.glb",
+    "modelFocusY": 0.95,
+    "modelDistance": 3.2
+  },
+  "tools": {
+    "heading": "My Arsenal.",
+    "intro": "Every blade is sharpened through practice. Hover over a tool to see where I've used it.",
+    "items": [
+      {
+        "name": "JavaScript",
+        "category": "Programming Languages",
+        "icon": "",
+        "description": "My web development foundation."
+      },
+      {
+        "name": "SQL",
+        "category": "Programming Languages",
+        "icon": "",
+        "description": "Databases, including MySQL in the Message Board app."
+      },
+      {
+        "name": "Linux",
+        "category": "Operating Systems",
+        "icon": "",
+        "description": "From fear of the command line to daily driver."
+      },
+      {
+        "name": "GitHub",
+        "category": "Development Tools",
+        "icon": "",
+        "description": "Version control and collaboration."
+      },
+      {
+        "name": "GH Actions",
+        "category": "CI/CD",
+        "icon": "",
+        "description": "Automated pipelines for the Pokemon site."
+      },
+      {
+        "name": "Jenkins",
+        "category": "CI/CD",
+        "icon": "",
+        "description": "Pipelines alongside GitHub Actions."
+      },
+      {
+        "name": "Docker",
+        "category": "Containers & Orchestration",
+        "icon": "",
+        "description": "Containerized the Message Board app."
+      },
+      {
+        "name": "Kubernetes",
+        "category": "Containers & Orchestration",
+        "icon": "",
+        "description": "Deployed with Argo CD and Helm on EKS."
+      },
+      {
+        "name": "AWS",
+        "category": "Cloud & Infrastructure",
+        "icon": "",
+        "description": "EKS, S3, CodeBuild, CodeDeploy and ECR."
+      },
+      {
+        "name": "Terraform",
+        "category": "Cloud & Infrastructure",
+        "icon": "",
+        "description": "Infrastructure as code for static site hosting."
+      }
+    ]
+  },
+  "projects": {
+    "heading": "Every Creation Tells a Story.",
+    "moreHeading": "More Creations",
+    "items": [
+      {
+        "title": "Message Board",
+        "category": "DevOps",
+        "description": "A 2-tier web application built with Flask and MySQL, containerized with Docker.",
+        "fullDescription": "Deployed to Kubernetes using Argo CD and Helm on AWS EKS.",
+        "image": "assets/images/projects/message-board.png",
+        "technologies": [
+          "Flask",
+          "MySQL",
+          "Docker",
+          "Kubernetes",
+          "Argo CD",
+          "Helm",
+          "AWS EKS"
+        ],
+        "liveUrl": "",
+        "githubUrl": "https://github.com/kaibad/message-board",
+        "featured": true
+      },
+      {
+        "title": "Pokemon",
+        "category": "CI/CD",
+        "description": "A static Pokemon website fully automated with Jenkins and GitHub Actions.",
+        "fullDescription": "Pipeline spans S3, CodeBuild, CodeDeploy and ECR.",
+        "image": "assets/images/projects/pokemon.png",
+        "technologies": [
+          "Jenkins",
+          "GitHub Actions",
+          "S3",
+          "CodeBuild",
+          "CodeDeploy",
+          "ECR"
+        ],
+        "liveUrl": "",
+        "githubUrl": "https://github.com/404bad/pokemon",
+        "featured": true
+      },
+      {
+        "title": "Static Site Hosting on S3",
+        "category": "DevOps",
+        "description": "Static site hosting on S3 with Terraform IaC. Automate your infrastructure deployment with ease.",
+        "fullDescription": "",
+        "image": "assets/images/projects/terraform-project.png",
+        "technologies": [
+          "Terraform",
+          "AWS S3"
+        ],
+        "liveUrl": "",
+        "githubUrl": "https://github.com/404bad/static-site-terraform",
+        "featured": false
+      },
+      {
+        "title": "DevOps Automation Toolkit",
+        "category": "Automation",
+        "description": "One modular CLI-based project to see how the DevOps pieces connect and work together.",
+        "fullDescription": "",
+        "image": "assets/images/projects/devops-toolkit.webp",
+        "technologies": [
+          "CLI",
+          "Automation"
+        ],
+        "liveUrl": "",
+        "githubUrl": "https://github.com/kaibad/devops-toolkit",
+        "featured": false
+      }
+    ]
+  },
+  "blogs": {
+    "heading": "Notes from the Path.",
+    "viewAllLabel": "View All Articles",
+    "viewAllUrl": "https://medium.com/@kailashbaduatwork",
+    "items": [
+      {
+        "title": "From Fear of Linux to Learning DevOps",
+        "excerpt": "A personal journey of overcoming the initial intimidation of the Linux command line and embracing the DevOps philosophy.",
+        "image": "assets/images/blog/myfearlinux.jpg",
+        "category": "Medium",
+        "date": "2026-05",
+        "readingTime": "",
+        "url": "https://medium.com/@kailashbaduatwork/from-fear-of-linux-to-learning-devops-4afedaf4cb62"
+      }
+    ]
+  },
+  "certifications": {
+    "heading": "Knowledge Earned. Skills Forged.",
+    "viewLabel": "View Certificate",
+    "items": [
+      {
+        "title": "Professional DevOps Training Certificate",
+        "organization": "Broadway Infosys",
+        "date": "2026",
+        "credentialId": "",
+        "credentialUrl": "",
+        "image": "assets/images/certifications/1777535333_11618_802757_page-0001.webp"
+      },
+      {
+        "title": "Database Fundamentals",
+        "organization": "CodeIT",
+        "date": "2026",
+        "credentialId": "",
+        "credentialUrl": "",
+        "image": "assets/images/certifications/cert-db-opt.jpg"
+      },
+      {
+        "title": "GitHub Foundations",
+        "organization": "CodeIT",
+        "date": "2025",
+        "credentialId": "",
+        "credentialUrl": "",
+        "image": "assets/images/certifications/cert-github-opt.jpg"
+      },
+      {
+        "title": "React Development",
+        "organization": "SikaiIT",
+        "date": "2025",
+        "credentialId": "",
+        "credentialUrl": "",
+        "image": "assets/images/certifications/cert-react.webp"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Every Journey Begins with a Conversation.",
+    "description": "Actively seeking entry-level roles, internships, and collaborative open-source projects where I can contribute and keep learning. Have advice, an opportunity, or an idea to build together? Let's connect.",
+    "email": "badukailash001@gmail.com",
+    "phone": "+977 9843952547",
+    "location": "Lalitpur, Nepal",
+    "formEndpoint": "https://script.google.com/macros/s/AKfycbyVynyo4gqENTVL2Qxvq2qaXy1Zejd3K_yLobwsvrEwC_2cGJSgUW6RnYRl5hvpuN4/exec",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/kailash-badu/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/kaibad"
+      },
+      {
+        "label": "Medium",
+        "url": "https://medium.com/@kailashbaduatwork"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Built with curiosity. Driven by continuous learning."
+  }
+}

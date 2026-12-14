@@ -1,517 +1,60 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>~/kailash.devops</title>
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Kailash Badu is a Backend Developer & DevOps Engineer based in Lalitpur, Nepal, specializing in containerized apps, CI/CD, and building reliable web solutions." />
-    <meta name="keywords" content="Kailash Badu, Backend Developer, DevOps Engineer, Nepal, Lalitpur, Docker, Kubernetes, AWS, Node.js, Express.js" />
-    <meta name="author" content="Kailash Badu" />
-    <meta property="og:title" content="Kailash Badu | Backend Developer & DevOps Engineer" />
-    <meta property="og:description" content="Portfolio of Kailash Badu, a Backend Developer & DevOps Engineer building clean code and scalable systems." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kailashbadu.com.np" />
-    <!-- Favicon: terminal emoji as SVG data URI -->
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230a0e14'/><text y='72' x='10' font-size='72' font-family='monospace' fill='%2300cfff'>$_</text></svg>"
-    />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kailash Badu | Portfolio</title>
+<meta name="description" content="A cinematic, samurai-inspired portfolio: a journey of discipline, creativity and innovation.">
+<meta property="og:title" content="Kailash Badu | Portfolio">
+<meta property="og:description" content="A journey of discipline, creativity and innovation.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#100b0b">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
 
-    <!-- AOS -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
-    />
-    <!-- Slick Carousel -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"
-    />
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    />
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
+<header id="nav" class="nav">
+  <a class="logo" href="#home" id="navLogo" aria-label="Home"></a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  <nav aria-label="Primary"><ul id="navLinks"></ul></nav>
+</header>
 
-    <link rel="stylesheet" href="styles.css?v=1.2.9" />
-  </head>
-  <body>
-    <!-- ════════════════════ MODE TRANSITION CURTAIN ════════════════════ -->
-    <div id="mode-curtain"></div>
-
-    <!-- ════════════════════ MAIN CLI OVERLAY ════════════════════ -->
-    <div id="main-cli-overlay">
-      <div id="mainCliOutput" class="main-t-body" role="log" aria-live="polite"></div>
-      <div class="main-t-input-row">
-        <span class="t-prompt-inline">
-          <span class="prompt-user" style="color: #facc15">kailashbadu</span><span class="prompt-at" style="color: #7d8590">@</span><span class="prompt-host" style="color: #4ade80">devops</span><span class="prompt-colon" style="color: #7d8590">:</span><span class="prompt-dir" style="color: #38bdf8">~</span><span class="prompt-sym" style="color: #7d8590">$</span>
-        </span>
-        <input
-          type="text"
-          id="mainCliInput"
-          class="t-input"
-          autocomplete="off"
-          spellcheck="false"
-          autofocus
-          aria-label="Main terminal input"
-        />
-      </div>
+<main id="main">
+  <section id="home" class="hero" aria-labelledby="heroTitle">
+    <div class="hero-text">
+      <p class="eyebrow" id="heroEyebrow"></p>
+      <h1 id="heroTitle"></h1>
+      <p class="lead" id="heroDesc"></p>
+      <div class="cta"><a class="btn btn-solid" id="heroPrimary" href="#about"></a><a class="btn" id="heroSecondary" href="#projects"></a></div>
     </div>
+    <div class="scroll-ind" aria-hidden="true"><span></span>Scroll</div>
+  </section>
 
-    <!-- ═══════════════════════════════ NAVBAR ═══════════════════════════════ -->
-    <nav
-      class="navbar"
-      id="navbar"
-      role="navigation"
-      aria-label="Main navigation"
-    >
-      <div class="nav-container">
-        <a href="#hero" class="nav-logo" aria-label="Home">
-          <span class="logo-bracket">[</span>
-          <span class="logo-text"
-            >kailash<span class="logo-accent">@</span>devops</span
-          >
-          <span class="logo-bracket">]</span>
-          <span class="cursor-blink">▋</span>
-        </a>
+  <section id="about" class="sec" aria-labelledby="aboutTitle"></section>
+  <section id="arsenal" class="sec" aria-labelledby="toolsTitle"></section>
+  <section id="projects" class="sec" aria-labelledby="projTitle"></section>
+  <section id="journal" class="sec" aria-labelledby="blogTitle"></section>
+  <section id="certifications" class="sec" aria-labelledby="certTitle"></section>
+  <section id="contact" class="sec contact" aria-labelledby="contactTitle"></section>
+</main>
 
-        <ul class="nav-links" id="navLinks" role="list">
-          <li>
-            <a href="#welcome" class="nav-link"
-              ><span class="link-prefix">~/</span>about</a
-            >
-          </li>
-          <li>
-            <a href="#tools" class="nav-link"
-              ><span class="link-prefix">~/</span>tools</a
-            >
-          </li>
-          <li>
-            <a href="#projects" class="nav-link"
-              ><span class="link-prefix">~/</span>projects</a
-            >
-          </li>
-          <!-- <li>
-            <a href="#testimonials" class="nav-link"
-              ><span class="link-prefix">~/</span>reviews</a
-            >
-          </li> -->
-          <li>
-            <a href="#certifications" class="nav-link"
-              ><span class="link-prefix">~/</span>certifications</a
-            >
-          </li>
-          <li>
-            <a href="#blogs" class="nav-link"
-              ><span class="link-prefix">~/</span>blogs</a
-            >
-          </li>
-          <li>
-            <a href="#contact" class="nav-link"
-              ><span class="link-prefix">~/</span>contact</a
-            >
-          </li>
-        </ul>
+<footer class="footer" id="footer"></footer>
+<div id="fallback" class="fallback" hidden></div>
 
-        <div class="nav-actions">
-          <button
-            class="theme-toggle"
-            id="viewToggle"
-            aria-label="Toggle CLI/GUI mode"
-            title="Toggle terminal interface"
-          >
-            <span class="toggle-icon"><i class="fa-solid fa-code"></i></span>
-            <span class="toggle-label">CLI</span>
-          </button>
-          <button
-            class="theme-toggle"
-            id="themeToggle"
-            aria-label="Toggle dark/light mode"
-            title="Toggle theme"
-          >
-            <span class="toggle-icon"
-              ><i class="fa-solid fa-terminal"></i
-            ></span>
-            <span class="toggle-label" id="themeLabel">LIGHT</span>
-          </button>
-          <button
-            class="hamburger"
-            id="hamburger"
-            aria-label="Open menu"
-            aria-expanded="false"
-          >
-            <span></span><span></span><span></span>
-          </button>
-        </div>
-      </div>
-    </nav>
-
-    <!-- ═══════════════════════════════ HERO ════════════════════════════════ -->
-    <section class="hero" id="hero" aria-label="Hero section">
-      <canvas id="heroCanvas" aria-hidden="true"></canvas>
-      <div class="hero-grid-overlay" aria-hidden="true"></div>
-      <div class="blob blob-1" aria-hidden="true"></div>
-      <div class="blob blob-2" aria-hidden="true"></div>
-      <div class="blob blob-3" aria-hidden="true"></div>
-
-      <div class="hero-content">
-        <div class="hero-terminal-bar" aria-hidden="true">
-          <span class="t-dot t-red"></span>
-          <span class="t-dot t-yellow"></span>
-          <span class="t-dot t-green"></span>
-          <span class="t-bar-title">bash — ~/portfolio — 80×24</span>
-        </div>
-        <div class="hero-prompt" aria-hidden="true">
-          <span class="prompt-user">kailash</span
-          ><span class="prompt-at">@</span
-          ><span class="prompt-host">devops</span
-          ><span class="prompt-colon">:</span><span class="prompt-dir">~</span
-          ><span class="prompt-sym">$</span>
-        </div>
-        <h1 class="hero-heading">
-          <span id="typedOutput"></span
-          ><span class="cursor-blink hero-cursor">█</span>
-        </h1>
-        <p class="hero-subtitle" id="hero-subtitle"></p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary"
-            ><i class="fa-solid fa-folder-open"></i> View Projects</a
-          >
-          <a
-            id="hero-cv-btn"
-            href="#"
-            download
-            class="btn btn-secondary"
-          >
-            <i class="fa-solid fa-download"></i> Download CV
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-scroll-hint" aria-label="Scroll down">
-        <span>scroll</span>
-        <i class="fa-solid fa-chevron-down"></i>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════ WELCOME ════════════════════════════════ -->
-    <section class="section welcome-section" id="welcome" aria-label="About me">
-      <div class="container">
-        <div class="section-header" data-aos="fade-up">
-          <span class="section-tag">// whoami</span>
-          <h2 class="section-title">&gt; cat <span class="accent">about.txt</span><span class="cursor-blink">_</span></h2>
-        </div>
-        <div class="welcome-grid">
-          <div class="welcome-text" data-aos="fade-right" data-aos-delay="50">
-            <!-- Profile photo -->
-            <div class="profile-photo-wrap">
-              <img
-                src="./assets/images/kailash-badu-ai.png"
-                alt="Kailash Badu — profile photo"
-                class="profile-photo"
-                id="profilePhoto"
-                loading="lazy"
-              />
-              <div class="profile-photo-glow" aria-hidden="true"></div>
-            </div>
-            <div id="about-paragraphs"></div>
-            <div class="welcome-stats" id="about-stats"></div>
-          </div>
-          <div
-            class="terminal-block interactive-terminal"
-            data-aos="fade-left"
-            data-aos-delay="200"
-            aria-label="Interactive terminal"
-          >
-            <div class="t-header">
-              <span class="t-dot t-red"></span>
-              <span class="t-dot t-yellow"></span>
-              <span class="t-dot t-green"></span>
-              <span class="t-title">kailash@devops: ~</span>
-              <button class="t-header-btn" id="tGuiBtn">[ GUI ]</button>
-            </div>
-            <div
-              class="t-body"
-              id="termOutput"
-              aria-live="polite"
-              role="log"
-            ></div>
-            <div class="t-input-row">
-              <span class="t-prompt-inline">
-                <span class="prompt-user">kailash</span
-                ><span class="prompt-at">@</span
-                ><span class="prompt-host">devops</span
-                ><span class="prompt-colon">:</span
-                ><span class="prompt-dir">~</span
-                ><span class="prompt-sym">$</span>
-              </span>
-              <input
-                type="text"
-                id="termInput"
-                class="t-input"
-                placeholder="type a command…"
-                autocomplete="off"
-                spellcheck="false"
-                aria-label="Terminal input"
-              />
-            </div>
-            <div class="t-hints">
-              <span>Try:</span>
-              <button class="t-hint-btn" data-cmd="whoami">whoami</button>
-              <button class="t-hint-btn" data-cmd="skills">skills</button>
-              <button class="t-hint-btn" data-cmd="experience">
-                experience
-              </button>
-              <button class="t-hint-btn" data-cmd="contact">contact</button>
-              <button class="t-hint-btn" data-cmd="help">help</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════ TOOLS ══════════════════════════════════ -->
-    <section
-      class="section tools-section"
-      id="tools"
-      aria-label="Tools and technologies"
-    >
-      <div class="container">
-        <div class="section-header" data-aos="fade-up">
-          <span class="section-tag">// ls -la tools/</span>
-          <h2 class="section-title">&gt; ls <span class="accent">tools/</span><span class="cursor-blink">_</span></h2>
-        </div>
-        <div class="tools-grid" id="tools-grid"></div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════ PROJECTS ═══════════════════════════════ -->
-    <section
-      class="section projects-section"
-      id="projects"
-      aria-label="Projects"
-    >
-      <div class="container">
-        <div class="section-header" data-aos="fade-up">
-          <span class="section-tag">// cat projects.json</span>
-          <h2 class="section-title">
-            &gt; cat <span class="accent">projects.json</span><span class="cursor-blink">_</span>
-          </h2>
-        </div>
-        
-        <div class="filter-bar" data-aos="fade-up" data-aos-delay="50">
-          <button class="filter-btn" data-filter="all">All</button>
-          <button class="filter-btn active" data-filter="devops">DevOps</button>
-          <button class="filter-btn" data-filter="backend">Backend</button>
-        </div>
-
-        <div class="projects-grid" id="projects-grid"></div>
-        
-      </div>
-    </section>
-
-    <!-- ════════════════════════════ BLOGS ══════════════════════════════════ -->
-    <section class="section blogs-section" id="blogs" aria-label="Latest Blogs">
-      <div class="container">
-        <div class="section-header" data-aos="fade-up">
-          <span class="section-tag">// grep -r "blog" ./content/</span>
-          <h2 class="section-title">
-            &gt; cat <span class="accent">latest_blog.md</span><span class="cursor-blink">_</span>
-          </h2>
-        </div>
-        <div class="blogs-grid" id="blogs-grid">
-          <!-- Dynamically injected from content.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════ TESTIMONIALS ═══════════════════════════════ -->
-    <section
-      class="section testimonials-section"
-      id="testimonials"
-      aria-label="Testimonials"
-    >
-      <div class="container">
-        <div class="section-header" data-aos="fade-up">
-          <span class="section-tag">// grep -r "reviews" ./clients/</span>
-          <h2 class="section-title">
-            &gt; tail <span class="accent">reviews.log</span><span class="cursor-blink">_</span>
-          </h2>
-        </div>
-        <div
-          class="testimonials-slider"
-          id="testimonials-slider"
-          data-aos="fade-up"
-          data-aos-delay="100"
-        ></div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════ CERTIFICATIONS ════════════════════════════ -->
-    <section class="section certifications-section" id="certifications" aria-label="Certifications">
-      <div class="container">
-        <div class="section-header" data-aos="fade-up">
-          <span class="section-tag">// ls -la ~/certifications</span>
-          <h2 class="section-title">
-            My <span class="accent">Certifications</span>
-          </h2>
-        </div>
-        <div class="cert-grid" id="certifications-grid">
-          <!-- Dynamically injected from content.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════ CONTACT ════════════════════════════════ -->
-    <section class="section contact-section" id="contact" aria-label="Contact">
-      <div class="container">
-        <div class="section-header" data-aos="fade-up">
-          <span class="section-tag">// ssh contact@Kailash.devops</span>
-          <h2 class="section-title">
-            &gt; ssh <span class="accent">contact@kailash.devops</span><span class="cursor-blink">_</span>
-          </h2>
-        </div>
-        <div class="contact-grid">
-          <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
-            <p id="contact-text"></p>
-            <ul class="contact-list" id="contact-list" role="list"></ul>
-          </div>
-          <form
-            class="contact-form"
-            id="contactForm"
-            novalidate
-            data-aos="fade-left"
-            data-aos-delay="200"
-            aria-label="Contact form"
-          >
-            <div class="form-group">
-              <label for="contactName" class="form-label">$ name:</label>
-              <input
-                type="text"
-                id="contactName"
-                name="name"
-                class="form-input"
-                placeholder="your_name"
-                autocomplete="name"
-                required
-              />
-              <span class="form-error" id="nameError" role="alert"></span>
-            </div>
-            <div class="form-group">
-              <label for="contactEmail" class="form-label">$ email:</label>
-              <input
-                type="email"
-                id="contactEmail"
-                name="email"
-                class="form-input"
-                placeholder="you@example.com"
-                autocomplete="email"
-                required
-              />
-              <span class="form-error" id="emailError" role="alert"></span>
-            </div>
-            <div class="form-group">
-              <label for="contactMsg" class="form-label">$ message:</label>
-              <textarea
-                id="contactMsg"
-                name="message"
-                class="form-input form-textarea"
-                placeholder="Hello Kailash, I have a project..."
-                rows="5"
-                required
-              ></textarea>
-              <span class="form-error" id="msgError" role="alert"></span>
-            </div>
-            <button type="submit" class="btn btn-primary btn-full">
-              <i class="fa-solid fa-paper-plane"></i> ./send_message.sh
-            </button>
-            <p
-              class="form-success"
-              id="formSuccess"
-              role="status"
-              aria-live="polite"
-            ></p>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════ FOOTER ═════════════════════════════════ -->
-    <footer class="footer" role="contentinfo">
-      <div class="footer-container">
-        <div class="footer-top">
-          <div class="footer-column footer-brand-column">
-            <a href="#hero" class="nav-logo footer-logo">
-              <span class="logo-bracket">[</span>
-              <span class="logo-text">kailash<span class="logo-accent">@</span>devops</span>
-              <span class="logo-bracket">]</span>
-            </a>
-            <p class="footer-tagline" id="footer-tagline"></p>
-            <p class="footer-description" id="footer-description"></p>
-            <div class="footer-social">
-              <a href="https://github.com/kaibad" class="social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-              <a href="https://www.linkedin.com/in/kailash-badu-9200142b3/" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-              <a href="mailto:badukailash001@gmail.com" class="social-link" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-            </div>
-          </div>
-
-          <div class="footer-column">
-            <h3 class="footer-heading">Navigation</h3>
-            <ul class="footer-links">
-              <li><a href="#hero"><span class="link-prefix">~/</span>home</a></li>
-              <li><a href="#welcome"><span class="link-prefix">~/</span>about</a></li>
-              <li><a href="#tools"><span class="link-prefix">~/</span>skills</a></li>
-              <li><a href="#projects"><span class="link-prefix">~/</span>projects</a></li>
-              <li><a href="#contact"><span class="link-prefix">~/</span>contact</a></li>
-            </ul>
-          </div>
-
-          <div class="footer-column">
-            <h3 class="footer-heading">Contact</h3>
-            <ul class="footer-contact-info">
-              <li><i class="fa-solid fa-location-dot"></i> Lalitpur, Nepal</li>
-              <li><i class="fa-solid fa-envelope"></i> badukailash001@gmail.com</li>
-              <li><i class="fa-solid fa-phone"></i> +977 9843952547</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="footer-divider"></div>
-
-        <div class="footer-bottom">
-          <div class="footer-copyright">
-            <p>© <span id="footerYear"></span> <span class="accent">Kailash Badu</span></p>
-          </div>
-          <div class="footer-status-pills">
-            <span class="status-pill"><span class="pill-dot"></span> $STATUS: Online</span>
-            <span class="status-pill secondary"><i class="fa-solid fa-code-branch"></i> v1.2.9</span>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-    <!-- jQuery -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <!-- Typed.js -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
-    <!-- AOS -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <!-- Slick -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
-    <!-- App -->
-    <script src="content.js?t=1713917000"></script>
-    <script src="scripts.js?v=1.3.1"></script>
-  </body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/scripts/scripts.js"></script>
+</body>
 </html>
