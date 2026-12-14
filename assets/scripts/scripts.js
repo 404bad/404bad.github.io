@@ -288,30 +288,33 @@ function initializeContactForm() {
     }
     try {
       const isAppsScript = ep.includes("script.google.com");
-      const r = await fetch(
-        ep,
-        isAppsScript
-          ? {
-              method: "POST",
-              mode: "no-cors",
-              body: new URLSearchParams(payload),
-            }
-          : {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json",
-                Accept: "application/json",
-              },
-              body: JSON.stringify({
-                timestamp: new Date().toISOString(),
-                ...payload,
-              }),
-            },
-      );
-      if (r.type !== "opaque" && !r.ok) throw new Error(r.status);
+      if (isAppsScript) {
+        // Plain form POST (no preflight); Apps Script replies with readable JSON.
+        const r = await fetch(ep, {
+          method: "POST",
+          body: new URLSearchParams(payload),
+        });
+        const j = await r.json();
+        if (!j.success)
+          throw new Error(j.message || "Script reported an error");
+      } else {
+        const r = await fetch(ep, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            timestamp: new Date().toISOString(),
+            ...payload,
+          }),
+        });
+        if (!r.ok) throw new Error(r.status);
+      }
       form.reset();
       say("Thank you — your message has been sent.");
-    } catch {
+    } catch (err) {
+      console.error("Contact form error:", err);
       say(
         "Something went wrong sending your message. Please email me directly.",
         true,
