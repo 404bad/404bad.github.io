@@ -48,7 +48,7 @@
     "model": "assets/models/samurai/spiderman.glb",
     "modelHeight": 3.6,
     "modelRotationY": 0,
-    "modelCredit": "Spider-Man and Miles Morales are Marvel/Sony characters. This is an unofficial fan tribute and is not affiliated with or endorsed by them."
+    "modelCredit": ""
   },
   "about": {
     "heading": "Learning the Craft. Building for the Cloud.",
@@ -70,8 +70,8 @@
     ],
     "statistics": [
       {
-         "value": "4+",
-         "label": "Hands-On Projects"
+        "value": "4+",
+        "label": "Hands-On Projects"
       },
       {
         "value": "4",
@@ -105,8 +105,8 @@
       }
     ],
     "model": "assets/models/samurai/miles.glb",
-    "modelFocusY": 0.95,
-    "modelDistance": 3.2
+    "modelFocusY": 0,
+    "modelDistance": 7.0
   },
   "tools": {
     "heading": "My Arsenal.",
@@ -323,5 +323,362 @@
   },
   "footer": {
     "tagline": "Built with curiosity. Driven by continuous learning."
-  }
+  },
+  "speech": {
+    "home": [
+      "Just a guy building, breaking, and shipping code.",
+      "Welcome to my corner of the server."
+    ],
+    "about": [
+      "No radioactive bite—just a terminal and a lot of curiosity.",
+      "Every great stack starts with a single commit."
+    ],
+    "arsenal": [
+      "My web-shooters? Linux, Docker, K8s!",
+      "Gear check: all green!"
+    ],
+    "projects": [
+      "Two-tier message board, deployed from scratch.",
+      "CI/CD pipeline running smoother than a fresh cluster.",
+      "Spinning up cloud infra with a single command.",
+      "Automating the boring stuff so I can build more."
+    ],
+    "journal": [
+      "Used to fear the command line. Now I live in it.",
+      "Field notes from learning in public."
+    ],
+    "certifications": [
+      "Proof of the late nights and lab hours.",
+      "Knowledge earned, skills forged!"
+    ],
+    "contact": [
+      "Have a role, project, or idea? Let's talk.",
+      "Ping my inbox—I promise quick uptime.",
+      "Don't leave me hanging, like a web!"
+    ]
+  },
+  "sfx": [
+    "THWIP!",
+    "WHOOSH!",
+    "POW!",
+    "ZAP!",
+    "BAM!",
+    "THWACK!"
+  ],
+  "graffiti": [
+    {
+      "section": "home",
+      "style": "brush",
+      "text": "Rust",
+      "size": "md",
+      "color": "cyan",
+      "y": "11%",
+      "rot": -5,
+      "drips": 0,
+      "mobile": false,
+      "r": "4%"
+    },
+    {
+      "section": "home",
+      "style": "icon",
+      "icon": "",
+      "size": "md",
+      "color": "yellow",
+      "x": "44%",
+      "y": "22%",
+      "rot": 12,
+      "drips": 0,
+      "speed": 0.3,
+      "mobile": false
+    },
+    {
+      "section": "home",
+      "style": "icon",
+      "icon": "",
+      "size": "sm",
+      "color": "ivory",
+      "x": "90%",
+      "y": "70%",
+      "rot": 0,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "about",
+      "style": "spray",
+      "text": "ORIGIN",
+      "size": "lg",
+      "color": "red",
+      "x": "3%",
+      "y": "77%",
+      "rot": -6,
+      "drips": 4,
+      "speed": 0
+    },
+    {
+      "section": "about",
+      "style": "icon",
+      "icon": "crown",
+      "size": "md",
+      "color": "gold",
+      "x": "34%",
+      "y": "2%",
+      "rot": -10,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "about",
+      "style": "marker",
+      "text": "still sticking around",
+      "size": "sm",
+      "color": "cyan",
+      "x": "4%",
+      "y": "90%",
+      "rot": 3,
+      "drips": 0
+    },
+    {
+      "section": "arsenal",
+      "style": "spray",
+      "text": "SWING ON",
+      "size": "lg",
+      "color": "magenta",
+      "x": "62%",
+      "y": "4%",
+      "rot": 4,
+      "drips": 3,
+      "mobile": false
+    },
+    {
+      "section": "arsenal",
+      "style": "marker",
+      "text": "coffee first, save NYC later",
+      "size": "sm",
+      "color": "cyan",
+      "x": "5%",
+      "y": "95%",
+      "rot": -2,
+      "drips": 0
+    },
+    {
+      "section": "arsenal",
+      "style": "icon",
+      "icon": "web",
+      "size": "lg",
+      "color": "ivory",
+      "x": "88%",
+      "y": "82%",
+      "rot": 0,
+      "opacity": 0.35,
+      "drips": 0,
+      "speed": 0.2,
+      "mobile": false
+    },
+    {
+      "section": "projects",
+      "style": "brush",
+      "text": "HUSTLE",
+      "size": "xl",
+      "color": "red",
+      "x": "55%",
+      "y": "2%",
+      "rot": -4,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "projects",
+      "style": "spray",
+      "text": "NAILED IT!",
+      "size": "md",
+      "color": "yellow",
+      "x": "3%",
+      "y": "31%",
+      "rot": -9,
+      "drips": 3,
+      "speed": 0.3,
+      "mobile": false
+    },
+    {
+      "section": "projects",
+      "style": "icon",
+      "icon": "spider",
+      "size": "md",
+      "color": "red",
+      "x": "46%",
+      "y": "52%",
+      "rot": 8,
+      "drips": 0,
+      "speed": 0.4,
+      "mobile": false
+    },
+    {
+      "section": "projects",
+      "style": "marker",
+      "text": "fall 7 times, swing up 8",
+      "size": "sm",
+      "color": "cyan",
+      "x": "8%",
+      "y": "96%",
+      "rot": -5,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "projects",
+      "style": "icon",
+      "icon": "splat",
+      "size": "md",
+      "color": "magenta",
+      "x": "80%",
+      "y": "92%",
+      "rot": 0,
+      "opacity": 0.7,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "journal",
+      "style": "spray",
+      "text": "",
+      "size": "lg",
+      "color": "cyan",
+      "x": "45%",
+      "y": "3%",
+      "rot": 3,
+      "drips": 3,
+      "mobile": false
+    },
+    {
+      "section": "journal",
+      "style": "icon",
+      "icon": "arrow",
+      "size": "md",
+      "color": "ivory",
+      "x": "68%",
+      "y": "62%",
+      "rot": 8,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "journal",
+      "style": "marker",
+      "text": "plot twist!",
+      "size": "md",
+      "color": "magenta",
+      "x": "70%",
+      "y": "76%",
+      "rot": -6,
+      "drips": 0
+    },
+    {
+      "section": "certifications",
+      "style": "spray",
+      "text": "LEVEL UP",
+      "size": "lg",
+      "color": "yellow",
+      "x": "56%",
+      "y": "3%",
+      "rot": -4,
+      "drips": 3,
+      "mobile": false
+    },
+    {
+      "section": "certifications",
+      "style": "icon",
+      "icon": "star",
+      "size": "md",
+      "color": "magenta",
+      "x": "86%",
+      "y": "70%",
+      "rot": 10,
+      "drips": 0
+    },
+    {
+      "section": "certifications",
+      "style": "marker",
+      "text": "gold star for me",
+      "size": "md",
+      "color": "cyan",
+      "x": "8%",
+      "y": "86%",
+      "rot": -3,
+      "drips": 0
+    },
+    {
+      "section": "contact",
+      "style": "spray",
+      "text": "SAY HI",
+      "size": "xl",
+      "color": "ivory",
+      "x": "58%",
+      "y": "3%",
+      "rot": -6,
+      "drips": 4,
+      "mobile": false
+    },
+    {
+      "section": "contact",
+      "style": "icon",
+      "icon": "arrow",
+      "size": "md",
+      "color": "yellow",
+      "x": "30%",
+      "y": "3%",
+      "rot": -12,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "contact",
+      "style": "icon",
+      "icon": "spider",
+      "size": "lg",
+      "color": "red",
+      "x": "82%",
+      "y": "60%",
+      "rot": -10,
+      "opacity": 0.5,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "contact",
+      "style": "marker",
+      "text": "let's swing together",
+      "size": "md",
+      "color": "cyan",
+      "x": "8%",
+      "y": "94%",
+      "rot": -2,
+      "drips": 0
+    },
+    {
+      "section": "footer",
+      "style": "marker",
+      "text": "thanks for swinging by!",
+      "size": "sm",
+      "color": "magenta",
+      "x": "3%",
+      "y": "30%",
+      "rot": -5,
+      "drips": 0,
+      "mobile": false
+    },
+    {
+      "section": "footer",
+      "style": "icon",
+      "icon": "web",
+      "size": "md",
+      "color": "ivory",
+      "x": "86%",
+      "y": "10%",
+      "rot": 0,
+      "opacity": 0.4,
+      "drips": 0,
+      "mobile": false
+    }
+  ]
 }

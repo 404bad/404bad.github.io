@@ -15,13 +15,33 @@
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<noscript><style>#loader{display:none!important}</style></noscript>
 </head>
-<body>
+<body class="is-loading">
+<div id="loader" class="loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+  <div class="loader-inner">
+    <ol class="loader-stages" id="loaderStages">
+      <li class="is-active">BUILD</li>
+      <li>TEST</li>
+      <li>DEPLOY</li>
+      <li>LIVE</li>
+    </ol>
+    <div class="loader-bar" aria-hidden="true"><span id="loaderBar"></span></div>
+    <div class="loader-meta">
+      <span id="loaderStatus">// initializing...</span>
+      <span id="loaderPct">00%</span>
+    </div>
+  </div>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <filter id="spray" x="-10%" y="-10%" width="120%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter>
+</defs></svg>
+
 
 <header id="nav" class="nav">
   <a class="logo" href="#home" id="navLogo" aria-label="Home"></a>
@@ -49,6 +69,8 @@
 </main>
 
 <footer class="footer" id="footer"></footer>
+<div id="speech" aria-hidden="true"></div>
+<div id="sfx" aria-hidden="true"></div>
 <div id="fallback" class="fallback" hidden></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
